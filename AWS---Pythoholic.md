@@ -9,6 +9,9 @@
 * * IAAS - Basic building blocks of cloud IT like server
 * * PAAS - Infrastructure is provided by cloud only applications need to be maintained 
 * * SAAS - ex : GIT
-* 
+* Types of cloud computing services 
+* * Public
+* * Private
+* * Hybrid 
  
 
