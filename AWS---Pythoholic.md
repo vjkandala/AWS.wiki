@@ -1,0 +1,1 @@
+* Cloud Computing - OnDemand availability of computer resources like datastorage and computing power without direct active management by the user.
