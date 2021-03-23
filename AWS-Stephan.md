@@ -9,3 +9,4 @@
 * * Distributing load across machines (ELB) - Elastic load balancer 
 * * scaling groups based on Auto scaling groups(ASG)
 * * Security Group - Firewall for your instance
+* * We can connect to EC2 via SSH/Putty/EC2 Instance Connect(Browser)
