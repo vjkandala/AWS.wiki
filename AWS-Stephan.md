@@ -8,3 +8,4 @@
 * * Storing data in virtual machines(EBS) - EBS - Elastic Block Store
 * * Distributing load across machines (ELB) - Elastic load balancer 
 * * scaling groups based on Auto scaling groups(ASG)
+* * Security Group - Firewall for your instance
