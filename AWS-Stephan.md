@@ -3,3 +3,8 @@
 * * Don't use Root account apart for initial set up
 * * User represents physical person, Groups represents group of people, Role represents to machine.
 * * Policies - Defines (user,Group or role) do and can't do, permissions are governed by JSON.
+* EC2 - Elastic Cloud Computing, it consists of below
+* * Renting Virtual Machines
+* * Storing data in virtual machines(EBS) - EBS - Elastic Block Store
+* * Distributing load across machines (ELB) - Elastic load balancer 
+* * scaling groups based on Auto scaling groups(ASG)
