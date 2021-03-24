@@ -20,4 +20,5 @@
 * * Not recommented to use ELastic IPv4
 * * * They often reflect poor architecture decisions
 * * * Instead use a random public IP and register DNS name to it.
+* * * Instean use loadbalancer and don't use a public IP.
 
