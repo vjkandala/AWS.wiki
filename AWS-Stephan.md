@@ -12,3 +12,4 @@
 * * We can connect to EC2 via SSH/Putty/EC2 Instance Connect(Browser)
 * Security Groups - fundamental for network security for AWS
 * * ALLOW, INBOUUND - Outside world to EC2 Instance machine, OUTBUND - EC2 Instance Machine to outside machine
+* * Security groups restricted only to particular region, if it is different region then new security group needs to be created. 
