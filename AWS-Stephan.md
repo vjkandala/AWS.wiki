@@ -24,7 +24,7 @@
 * EC2 User Data - BootStrap our Instances by using Ec2 User Data script - Bootstrap - Start of the server Instance and run only once during startup 
 * EC2 Instance Types 
 * * OnDemand Instances - short workload and predictable pricing - Pay on the go
-* * Reservered - (Minimum 1 year)
+* * Reservered - (Minimum 1 year) - Traditional IT - Discount upto 75% compared to OnDemand
 * * * Reserved Instances : Long workloads 
 * * * Convertible Reserved Instances : long workload with flexible instances 
 * * * Scheduled Reserved Instances : examples - every thursday between 3PM and 6PM
