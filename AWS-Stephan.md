@@ -28,7 +28,7 @@
 * * * Reserved Instances : Long workloads 
 * * * Convertible Reserved Instances : long workload with flexible instances 
 * * * Scheduled Reserved Instances : examples - every thursday between 3PM and 6PM
-* * Spot Instances - short workloads,for cheap 
+* * Spot Instances - short workloads,for cheap - Discount upto 99% compared to OnDemand
 * * Dedicated Instances - No other customer share the Instances
 * * Dedicated Hosts - Book entire physical server
 
