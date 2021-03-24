@@ -23,7 +23,7 @@
 * * * Instean use loadbalancer and don't use a public IP.
 * EC2 User Data - BootStrap our Instances by using Ec2 User Data script - Bootstrap - Start of the server Instance and run only once during startup 
 * EC2 Instance Types 
-* * OnDemand Instances - short workload and predictable pricing
+* * OnDemand Instances - short workload and predictable pricing - Pay on the go
 * * Reservered - (Minimum 1 year)
 * * * Reserved Instances : Long workloads 
 * * * Convertible Reserved Instances : long workload with flexible instances 
