@@ -22,5 +22,15 @@
 * * * Instead use a random public IP and register DNS name to it.
 * * * Instean use loadbalancer and don't use a public IP.
 * EC2 User Data - BootStrap our Instances by using Ec2 User Data script - Bootstrap - Start of the server Instance and run only once during startup 
+* EC2 Instance Types 
+* * OnDemand Instances - short workload and predictable pricing
+* * Reservered - (Minimum 1 year)
+* * * Reserved Instances : Long workloads 
+* * * Convertible Reserved Instances : long workload with flexible instances 
+* * * Scheduled Reserved Instances : examples - every thursday between 3PM and 6PM
+* * Spot Instances - short workloads,for cheap 
+* * Dedicated Instances - No other customer share the Instances
+* * Dedicated Hosts - Book entire physical server
+
 
 
