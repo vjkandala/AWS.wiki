@@ -16,10 +16,11 @@
 * * IPV4 - used for communicating between the machines(0-255.0-255.0-255.0-255) and IPV6 - used for IOT
 * * Public IPV4 - Must be unique across the whole web
 * * Private IPV4 - Available in private Network and connect to internet via gateway
-* EC2 User Data - BootStrap our Instances by using Ec2 User Data script - Bootstrap - Start of the server Instance and run only once during startup 
 * * Public IPV4 will change once we restart the Instance, to keep static then ELastic IPV4
 * * Not recommented to use ELastic IPv4
 * * * They often reflect poor architecture decisions
 * * * Instead use a random public IP and register DNS name to it.
 * * * Instean use loadbalancer and don't use a public IP.
+* EC2 User Data - BootStrap our Instances by using Ec2 User Data script - Bootstrap - Start of the server Instance and run only once during startup 
+
 
