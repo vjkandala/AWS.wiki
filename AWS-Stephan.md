@@ -14,4 +14,10 @@
 * * ALLOW, INBOUUND - Outside world to EC2 Instance machine, OUTBUND - EC2 Instance Machine to outside machine
 * * Security groups restricted only to particular region, if it is different region then new security group needs to be created. 
 * * IPV4 - used for communicating between the machines(0-255.0-255.0-255.0-255) and IPV6 - used for IOT
-* * Public IPV4 - 
+* * Public IPV4 - Must be unique across the whole web
+* * Private IPV4 - Available in private Network and connect to internet via gateway
+* * Public IPV4 will change once we restart the Instance, to keep static then ELastic IPV4
+* * Not recommented to use ELastic IPv4
+* * * They often reflect poor architecture decisions
+* * * Instead use a random public IP and register DNS name to it.
+
