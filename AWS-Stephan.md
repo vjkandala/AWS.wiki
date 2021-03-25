@@ -32,5 +32,12 @@
 * * Dedicated Instances - No other customer share the Instances
 * * Dedicated Hosts - Book entire physical server
 
+* Elastic Load Balancer - Distribute the traffic to the EC2 Instances 
+* Three types of ELB : 
+* * Classic Load Balaner : (v1 - old generation) - 2009 - HTTP,HTTPS, TCP
+* * Application Load Balancer : (v2 - New generation) - 2016 - HTTP,HTTPS, Web Sockets 
+* * Network Load Balancer :  (v3 - New generation) - 2017 - TCP, TLS, UDP
+
+
 
 
