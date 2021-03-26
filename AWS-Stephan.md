@@ -37,6 +37,8 @@
 * * Classic Load Balaner : (v1 - old generation) - 2009 - HTTP,HTTPS, TCP
 * * Application Load Balancer : (v2 - New generation) - 2016 - HTTP,HTTPS, Web Sockets 
 * * Network Load Balancer :  (v3 - New generation) - 2017 - TCP, TLS, UDP
+* AWS EBS : Elastic Block Storage 
+* * EC2 Instance can killed unexpectedly, so we need to attach the volume called as EBS 
 
 
 
