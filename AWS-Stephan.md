@@ -40,6 +40,7 @@
 * AWS EBS : Elastic Block Storage 
 * * EC2 Instance can killed unexpectedly, so we need to attach the volume called as EBS 
 * * Its Network Drive not physical drive and uses network to communicate and easily can be detached from EC2 Instance
+* * Attached to availability zone cant use in another zone
 
 
 
