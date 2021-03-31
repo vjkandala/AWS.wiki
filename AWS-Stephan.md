@@ -48,6 +48,10 @@
 * * * SCI(HDD)
 * AWS EFS : Elastic File storage 
 * * Available in multiple zones and very costly compared to EBS.
+* AWS RDS : Relational Database services
+* * Managed db service for db use SQL as a query language
+* * Allows to create db in cloud and managed by aws
+* * Postgresql,Mysql,oracle,mariadb,microsoft sql server and aurora(AWS owned)
 
 
 
