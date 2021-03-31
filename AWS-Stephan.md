@@ -46,6 +46,8 @@
 * * * IOI(SSD)
 * * * STI(HDD)
 * * * SCI(HDD)
+* AWS EFS : Elastic File storage 
+* * Available in multiple zones and very costly compared to EBS.
 
 
 
